@@ -1,0 +1,676 @@
+{
+  "generatedAt": "2025-12-16T04:10:26.521Z",
+  "components": [
+    {
+      "tag": "baseGroup",
+      "exportName": "baseGroupProps",
+      "schema": {
+        "$ref": "#/definitions/baseGroupProps",
+        "definitions": {
+          "baseGroupProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "battery",
+      "exportName": "batteryProps",
+      "schema": {
+        "$ref": "#/definitions/batteryProps",
+        "definitions": {
+          "batteryProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "board",
+      "exportName": "boardProps",
+      "schema": {
+        "$ref": "#/definitions/boardProps",
+        "definitions": {
+          "boardProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "bug",
+      "exportName": "bugProps",
+      "schema": {
+        "$ref": "#/definitions/bugProps",
+        "definitions": {
+          "bugProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "capacitor",
+      "exportName": "capacitorProps",
+      "schema": {
+        "$ref": "#/definitions/capacitorProps",
+        "definitions": {
+          "capacitorProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "chip",
+      "exportName": "chipProps",
+      "schema": {
+        "$ref": "#/definitions/chipProps",
+        "definitions": {
+          "chipProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "circleSmtPad",
+      "exportName": "circleSmtPadProps",
+      "schema": {
+        "$ref": "#/definitions/circleSmtPadProps",
+        "definitions": {
+          "circleSmtPadProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "circleSolderPaste",
+      "exportName": "circleSolderPasteProps",
+      "schema": {
+        "$ref": "#/definitions/circleSolderPasteProps",
+        "definitions": {
+          "circleSolderPasteProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "commonComponent",
+      "exportName": "commonComponentProps",
+      "schema": {
+        "$ref": "#/definitions/commonComponentProps",
+        "definitions": {
+          "commonComponentProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "commonLayout",
+      "exportName": "commonLayoutProps",
+      "schema": {
+        "$ref": "#/definitions/commonLayoutProps",
+        "definitions": {
+          "commonLayoutProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "component",
+      "exportName": "componentProps",
+      "schema": {
+        "$ref": "#/definitions/componentProps",
+        "definitions": {
+          "componentProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "constrainedLayout",
+      "exportName": "constrainedLayoutProps",
+      "schema": {
+        "$ref": "#/definitions/constrainedLayoutProps",
+        "definitions": {
+          "constrainedLayoutProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "constraint",
+      "exportName": "constraintProps",
+      "schema": {
+        "$ref": "#/definitions/constraintProps",
+        "definitions": {
+          "constraintProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "crystal",
+      "exportName": "crystalProps",
+      "schema": {
+        "$ref": "#/definitions/crystalProps",
+        "definitions": {
+          "crystalProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "diode",
+      "exportName": "diodeProps",
+      "schema": {
+        "$ref": "#/definitions/diodeProps",
+        "definitions": {
+          "diodeProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "fabricationNotePath",
+      "exportName": "fabricationNotePathProps",
+      "schema": {
+        "$ref": "#/definitions/fabricationNotePathProps",
+        "definitions": {
+          "fabricationNotePathProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "fabricationNoteText",
+      "exportName": "fabricationNoteTextProps",
+      "schema": {
+        "$ref": "#/definitions/fabricationNoteTextProps",
+        "definitions": {
+          "fabricationNoteTextProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "footprint",
+      "exportName": "footprintProps",
+      "schema": {
+        "$ref": "#/definitions/footprintProps",
+        "definitions": {
+          "footprintProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "group",
+      "exportName": "groupProps",
+      "schema": {
+        "$ref": "#/definitions/groupProps",
+        "definitions": {
+          "groupProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "hole",
+      "exportName": "holeProps",
+      "schema": {
+        "$ref": "#/definitions/holeProps",
+        "definitions": {
+          "holeProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "inductor",
+      "exportName": "inductorProps",
+      "schema": {
+        "$ref": "#/definitions/inductorProps",
+        "definitions": {
+          "inductorProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "jumper",
+      "exportName": "jumperProps",
+      "schema": {
+        "$ref": "#/definitions/jumperProps",
+        "definitions": {
+          "jumperProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "led",
+      "exportName": "ledProps",
+      "schema": {
+        "$ref": "#/definitions/ledProps",
+        "definitions": {
+          "ledProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "netAlias",
+      "exportName": "netAliasProps",
+      "schema": {
+        "$ref": "#/definitions/netAliasProps",
+        "definitions": {
+          "netAliasProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "net",
+      "exportName": "netProps",
+      "schema": {
+        "$ref": "#/definitions/netProps",
+        "definitions": {
+          "netProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "pcbKeepout",
+      "exportName": "pcbKeepoutProps",
+      "schema": {
+        "$ref": "#/definitions/pcbKeepoutProps",
+        "definitions": {
+          "pcbKeepoutProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "pcbLayout",
+      "exportName": "pcbLayoutProps",
+      "schema": {
+        "$ref": "#/definitions/pcbLayoutProps",
+        "definitions": {
+          "pcbLayoutProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "pcbSameXConstraint",
+      "exportName": "pcbSameXConstraintProps",
+      "schema": {
+        "$ref": "#/definitions/pcbSameXConstraintProps",
+        "definitions": {
+          "pcbSameXConstraintProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "pcbSameYConstraint",
+      "exportName": "pcbSameYConstraintProps",
+      "schema": {
+        "$ref": "#/definitions/pcbSameYConstraintProps",
+        "definitions": {
+          "pcbSameYConstraintProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "pcbTrace",
+      "exportName": "pcbTraceProps",
+      "schema": {
+        "$ref": "#/definitions/pcbTraceProps",
+        "definitions": {
+          "pcbTraceProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "pcbXDistConstraint",
+      "exportName": "pcbXDistConstraintProps",
+      "schema": {
+        "$ref": "#/definitions/pcbXDistConstraintProps",
+        "definitions": {
+          "pcbXDistConstraintProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "pcbYDistConstraint",
+      "exportName": "pcbYDistConstraintProps",
+      "schema": {
+        "$ref": "#/definitions/pcbYDistConstraintProps",
+        "definitions": {
+          "pcbYDistConstraintProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "pinHeader",
+      "exportName": "pinHeaderProps",
+      "schema": {
+        "$ref": "#/definitions/pinHeaderProps",
+        "definitions": {
+          "pinHeaderProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "platedHole",
+      "exportName": "platedHoleProps",
+      "schema": {
+        "$ref": "#/definitions/platedHoleProps",
+        "definitions": {
+          "platedHoleProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "port",
+      "exportName": "portProps",
+      "schema": {
+        "$ref": "#/definitions/portProps",
+        "definitions": {
+          "portProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "potentiometer",
+      "exportName": "potentiometerProps",
+      "schema": {
+        "$ref": "#/definitions/potentiometerProps",
+        "definitions": {
+          "potentiometerProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "powerSource",
+      "exportName": "powerSourceProps",
+      "schema": {
+        "$ref": "#/definitions/powerSourceProps",
+        "definitions": {
+          "powerSourceProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "pushButton",
+      "exportName": "pushButtonProps",
+      "schema": {
+        "$ref": "#/definitions/pushButtonProps",
+        "definitions": {
+          "pushButtonProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "rectSmtPad",
+      "exportName": "rectSmtPadProps",
+      "schema": {
+        "$ref": "#/definitions/rectSmtPadProps",
+        "definitions": {
+          "rectSmtPadProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "rectSolderPaste",
+      "exportName": "rectSolderPasteProps",
+      "schema": {
+        "$ref": "#/definitions/rectSolderPasteProps",
+        "definitions": {
+          "rectSolderPasteProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "resistor",
+      "exportName": "resistorProps",
+      "schema": {
+        "$ref": "#/definitions/resistorProps",
+        "definitions": {
+          "resistorProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "rotatedRectSmtPad",
+      "exportName": "rotatedRectSmtPadProps",
+      "schema": {
+        "$ref": "#/definitions/rotatedRectSmtPadProps",
+        "definitions": {
+          "rotatedRectSmtPadProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "routeHintPoint",
+      "exportName": "routeHintPointProps",
+      "schema": {
+        "$ref": "#/definitions/routeHintPointProps",
+        "definitions": {
+          "routeHintPointProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "schematicBox",
+      "exportName": "schematicBoxProps",
+      "schema": {
+        "$ref": "#/definitions/schematicBoxProps",
+        "definitions": {
+          "schematicBoxProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "schematicLine",
+      "exportName": "schematicLineProps",
+      "schema": {
+        "$ref": "#/definitions/schematicLineProps",
+        "definitions": {
+          "schematicLineProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "schematicPath",
+      "exportName": "schematicPathProps",
+      "schema": {
+        "$ref": "#/definitions/schematicPathProps",
+        "definitions": {
+          "schematicPathProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "schematicText",
+      "exportName": "schematicTextProps",
+      "schema": {
+        "$ref": "#/definitions/schematicTextProps",
+        "definitions": {
+          "schematicTextProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "silkscreenCircle",
+      "exportName": "silkscreenCircleProps",
+      "schema": {
+        "$ref": "#/definitions/silkscreenCircleProps",
+        "definitions": {
+          "silkscreenCircleProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "silkscreenLine",
+      "exportName": "silkscreenLineProps",
+      "schema": {
+        "$ref": "#/definitions/silkscreenLineProps",
+        "definitions": {
+          "silkscreenLineProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "silkscreenPath",
+      "exportName": "silkscreenPathProps",
+      "schema": {
+        "$ref": "#/definitions/silkscreenPathProps",
+        "definitions": {
+          "silkscreenPathProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "silkscreenRect",
+      "exportName": "silkscreenRectProps",
+      "schema": {
+        "$ref": "#/definitions/silkscreenRectProps",
+        "definitions": {
+          "silkscreenRectProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "silkscreenText",
+      "exportName": "silkscreenTextProps",
+      "schema": {
+        "$ref": "#/definitions/silkscreenTextProps",
+        "definitions": {
+          "silkscreenTextProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "smtPad",
+      "exportName": "smtPadProps",
+      "schema": {
+        "$ref": "#/definitions/smtPadProps",
+        "definitions": {
+          "smtPadProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "solderPaste",
+      "exportName": "solderPasteProps",
+      "schema": {
+        "$ref": "#/definitions/solderPasteProps",
+        "definitions": {
+          "solderPasteProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "subcircuitGroup",
+      "exportName": "subcircuitGroupProps",
+      "schema": {
+        "$ref": "#/definitions/subcircuitGroupProps",
+        "definitions": {
+          "subcircuitGroupProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "subcircuit",
+      "exportName": "subcircuitProps",
+      "schema": {
+        "$ref": "#/definitions/subcircuitProps",
+        "definitions": {
+          "subcircuitProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "supplier",
+      "exportName": "supplierProps",
+      "schema": {
+        "$ref": "#/definitions/supplierProps",
+        "definitions": {
+          "supplierProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "switch",
+      "exportName": "switchProps",
+      "schema": {
+        "$ref": "#/definitions/switchProps",
+        "definitions": {
+          "switchProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "traceHint",
+      "exportName": "traceHintProps",
+      "schema": {
+        "$ref": "#/definitions/traceHintProps",
+        "definitions": {
+          "traceHintProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "trace",
+      "exportName": "traceProps",
+      "schema": {
+        "$ref": "#/definitions/traceProps",
+        "definitions": {
+          "traceProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    },
+    {
+      "tag": "via",
+      "exportName": "viaProps",
+      "schema": {
+        "$ref": "#/definitions/viaProps",
+        "definitions": {
+          "viaProps": {}
+        },
+        "$schema": "http://json-schema.org/draft-07/schema#"
+      }
+    }
+  ]
+}

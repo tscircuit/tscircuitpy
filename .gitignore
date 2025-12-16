@@ -1,1 +1,6 @@
 dist
+node_modules
+.tscircuit-workdir
+*.lockb
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+{
+  "name": "tscircuitpy-codegen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dump-props-schema": "bun run dump-props-schema.ts",
+    "build": "bunx tsc --noEmit"
+  },
+  "dependencies": {
+    "@tscircuit/props": "^0.0.110"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "typescript": "^5.6.3",
+    "zod-to-json-schema": "^3.23.5"
+  }
+}
