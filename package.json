@@ -1,0 +1,10 @@
+{
+  "name": "tscircuitpy",
+  "private": true,
+  "scripts": {
+    "format": "bunx prettier --write --ignore-unknown \"{src,scripts,codegen,tests}/**/*.{js,ts,tsx,md,json,py}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.4.1"
+  }
+}
